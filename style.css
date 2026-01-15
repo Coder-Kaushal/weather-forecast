@@ -1,0 +1,449 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body,html{
+  width: 100vw;
+  min-height: 100vh;
+  background-image: url(photo5.webp);
+  background-size: cover;
+  transition: background 0.6s ease;
+  
+}
+.day{
+  background-image: url(photo5.webp);
+}
+.sun{
+  background-image: url(icons8-summer-100.png);
+}
+.night{
+  background-image: url(photo8.avif);
+}
+.moon{
+  background-image: url(icons8-moon-and-stars-100.png);
+}
+.container{
+  width: 100%;
+  min-height: 100vh;
+  
+}
+.container p{
+  justify-self: center;
+  font-size: 1.5rem;
+  color: white;
+  display:  none;
+}
+.cont{
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+}
+.search_city{
+  width: 60%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.search_bar{
+  width: 60%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.city{
+  width: 70%;
+}
+.city input{
+  width: 99%;
+  min-height: 6vh;
+  padding-left: 5%;
+  border: .05rem solid white;
+  border-radius: 1rem;
+  outline: none;
+  font-size: 1.1rem;
+  background-color: white;
+  box-shadow: .05rem .05rem .05rem rgb(249, 247, 247);
+  transition: transform .5sec ease;
+}
+.city input:hover{
+  transform: scale(1.02);
+}
+.search{
+  width: 30%;
+}
+.search button{
+  width: 100%;
+  min-height: 6vh;
+  border-radius: 1rem;
+  font-size: 1.2rem;
+  background-color: rgb(44, 92, 205);
+  font-weight: 700;
+  color: rgb(255, 255, 255);
+  border-style: none;
+  transition: transform .5sec ease;
+}
+.search button:hover{
+  transform: scale(1.03);
+}
+.lang{
+  width: 20%;
+  display: flex;
+  align-items: center;
+}
+#drop{
+  font-size: 1.1rem;
+  width: 40%;
+  box-shadow: .05rem .05rem .05rem rgb(228, 225, 225);
+  border-style: none;
+  border-radius: 1rem;
+  background-color: transparent;
+  transition: transform .5sec ease;
+}
+#drop:hover{
+  transform: scale(1.03);
+}
+.all_info{
+  width: 60%;
+}
+.temp_info{
+  width: 100%;
+  min-height: 30vh;
+  border-bottom-width: .05rem;
+  border-color: black;
+  border-bottom-style: solid;
+  display: flex;
+  justify-content: space-between;
+
+}
+.temp_logo{
+  width: 30%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.tl{
+  min-width: 6rem;
+  height: 15vh;
+}
+
+.temp{
+  width: 70%;
+  min-height: 25vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+}
+.temp_city{
+  width: 90%;
+  font-size: 2rem;
+  font-weight: 700;
+  color: white;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  
+}
+.temp_data{
+  width: 90%;
+  color: white;
+  font-size: clamp(3rem, 10vw, 7rem);
+  font-weight: 700;
+  justify-self: center;
+}
+
+.rest_info{
+  width: 100%;
+
+
+}
+.extra{
+  width: 99%;
+  padding-top: 2%;
+}
+.extra_info{
+  width: 100%;
+  min-height: 6vh;
+  display: flex;
+  transition: transform .6sec ease;
+}
+.extra_info:hover{
+  transform: scale(1.01);
+}
+.logo{
+  width: 10%;
+}
+.logo img{
+  width: 40%;
+}
+.info{
+  width: 90%;
+  color: white;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  font-size: 1.3rem;
+}
+.next_days{
+  width: 99%;
+  display: flex;
+  justify-content: space-between;
+  align-items: self-end;
+}
+.box{
+  width: 19%;
+  border-radius: .5rem;
+  border: .05rem solid white;
+  transition: transform .6sec ease;
+  box-shadow: .15rem .15rem .15rem .15rem rgb(170, 194, 226);
+  font-size: 1.1rem;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  color: white;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-content: center;
+}
+.box:hover{
+  transform: scale(1.05);
+}
+.day_temp{
+  width: 80%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+.cloud_img{
+  width: 80%;
+  background-size: cover;
+}
+.cloud_img img{
+  width: 100%;
+  height: 15vh;
+}
+
+
+@media(max-width: 650px){
+  *{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+  }
+  body,html{
+    width: 100vw;
+    min-height: 100vh;
+    background-image: url(photo5.webp);
+    background-size: cover;
+    transition: background 0.6s ease;
+    
+  }
+  .day{
+    background-image: url(photo5.webp);
+  }
+  .sun{
+    background-image: url(icons8-summer-100.png);
+  }
+  .night{
+    background-image: url(photo8.avif);
+  }
+  .moon{
+    background-image: url(icons8-moon-and-stars-100.png);
+  }
+  .container{
+    width: 100%;
+    min-height: 100vh;
+    
+  }
+  .container p{
+    justify-self: center;
+    font-size: 1.5rem;
+    color: white;
+    display:  none;
+  }
+  .cont{
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-wrap: wrap;
+    align-content: center;
+    justify-content: center;
+  }
+  .search_city{
+    width: 95%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .search_bar{
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+  }
+  .city{
+    width: 100%;
+  }
+  .city input{
+    width: 99%;
+    min-height: 6vh;
+    padding-left: 5%;
+    border: .05rem solid white;
+    border-radius: 1rem;
+    outline: none;
+    font-size: 1.1rem;
+    background-color: white;
+    box-shadow: .05rem .05rem .05rem rgb(249, 247, 247);
+    transition: transform .5sec ease;
+  }
+  .city input:hover{
+    transform: scale(1.02);
+  }
+  .search{
+    width: 30%;
+  }
+  .search button{
+    width: 100%;
+    min-height: 6vh;
+    border-radius: 1rem;
+    font-size: 1.2rem;
+    background-color: rgb(44, 92, 205);
+    font-weight: 700;
+    color: rgb(255, 255, 255);
+    border-style: none;
+    transition: transform .5sec ease;
+  }
+  .search button:hover{
+    transform: scale(1.03);
+  }
+  .lang{
+    width: 20%;
+    display: none;
+    align-items: center;
+  }
+
+  .all_info{
+    width: 93%;
+  }
+  .temp_info{
+    width: 100%;
+    min-height: 30vh;
+    border-bottom-width: .05rem;
+    border-color: black;
+    border-bottom-style: solid;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+  }
+  .temp_logo{
+    width: 30%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .tl{
+    min-width: 6rem;
+    height: 14vh;
+  }
+
+  .temp{
+    width: 70%;
+    min-height: 20vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .temp_city{
+    width: 90%;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: white;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: end;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    
+  }
+  .temp_data{
+    width: 90%;
+    color: white;
+    font-size: clamp(3rem, 15vw, 7rem);
+    font-weight: 700;
+    justify-self: center;
+  }
+
+  .rest_info{
+    width: 100%;
+
+
+  }
+  .extra{
+    width: 99%;
+    padding-top: 2%;
+  }
+  .extra_info{
+    width: 100%;
+    min-height: 6vh;
+    display: flex;
+    transition: transform .6sec ease;
+  }
+  .extra_info:hover{
+    transform: scale(1.01);
+  }
+  .logo{
+    width: 10%;
+  }
+  .logo img{
+    width: 40%;
+  }
+  .info{
+    width: 90%;
+    color: white;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 1.3rem;
+  }
+  .next_days{
+    width: 99%;
+    display: flex;
+    justify-content: space-between;
+    align-items: self-end;
+  }
+  .box{
+    width: 19%;
+    border-radius: .5rem;
+    border: .05rem solid white;
+    transition: transform .6sec ease;
+    box-shadow: .15rem .15rem .15rem .15rem rgb(170, 194, 226);
+    font-size: 1.1rem;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: white;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-content: center;
+  }
+  .box:hover{
+    transform: scale(1.05);
+  }
+  .day_temp{
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+  }
+  .cloud_img{
+    width: 100%;
+    background-size: cover;
+  }
+  .cloud_img img{
+    width: 100%;
+    height: 10vh;
+  }
+
+
+
+  }
